@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tabel Data — Loket Layanan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <span class="stub-dot"></span>
+        <span>
+          Loket Layanan
+          <small>Sistem Input &amp; Rekap Data</small>
+        </span>
+      </a>
+      <nav class="tabs">
+        <a href="index.html">Form Input</a>
+        <a href="tabel.html" class="active">Tabel Data</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="page-head">
+      <p class="eyebrow">Langkah 2 dari 2</p>
+      <h1>Rekap seluruh tiket</h1>
+      <p>Semua data yang masuk dari form input ditampilkan di sini, tersimpan langsung di peramban Anda.</p>
+    </div>
+
+    <div class="table-toolbar">
+      <span class="count-badge" id="count-badge"><strong>0</strong> tiket tercatat</span>
+      <a href="index.html" class="btn btn-ghost" style="text-decoration:none;">+ Tiket Baru</a>
+    </div>
+
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>No. Tiket</th>
+            <th>Nama</th>
+            <th>NIM</th>
+            <th>Jenis Layanan</th>
+            <th>Keterangan</th>
+            <th>Waktu Input</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+      </table>
+    </div>
+
+    <div class="empty-state" id="empty-state" style="display:none;">
+      <div class="glyph">☐</div>
+      <p>Belum ada tiket yang tercatat.</p>
+      <a href="index.html">Buat tiket pertama →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    Dibuat untuk latihan Web Development &amp; Git/GitHub workflow.
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
